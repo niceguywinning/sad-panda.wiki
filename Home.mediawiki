@@ -1,3 +1,3 @@
 The Sad Panda BR! compiler has a few nice features but is also missing some important ones.  The most important thing that sad panda does is provide a plugin system for extension.
 
-Most of the functionality is in the plugins, but there is a strong shared library called [[BambooForset.br]].  The primary compiler program that launches everything is [[Compile.br]].  [[Developer Settings.proc]] allows for user settings, but so does some files that are also in the [[PlugIns]] individual folder.
+Most of the functionality is in the [[PlugIns]], but there is a strong shared library called [[BambooForest.br]].  The primary compiler program that launches everything is [[Compile.br]].  [[Developer Settings.proc]] allows for user settings, but so does some files that are also in the PlugIns individual folder.  There are also some very importan [[environment variables]] which are avaialble for use by Plugins.
