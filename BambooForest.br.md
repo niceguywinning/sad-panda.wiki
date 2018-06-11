@@ -2,9 +2,9 @@
 
 BambooForest.br hosts a vareity of library functions for PlugIn developers to use.
 
-*fnOpenInAndOut(fileName$*256,&hIn,&hOut; tempFileSuffix$*64)
-*fnCloseInAndOut(&hIn,&hOut)
-*fnHas(something$*128)
+* fnOpenInAndOut(fileName$*256,&hIn,&hOut; tempFileSuffix$*64)
+* fnCloseInAndOut(&hIn,&hOut)
+* fnHas(something$*128)
 **  ! should be setup before first use by fn_hasInitialScan
 **  ! uses local variables: mat hasKey$, mat hasKeyN
 *fnHasInitialScan(hisFilename$*256)
