@@ -1,0 +1,1 @@
+'''Simple SRep''' is configured by use of the '''srepList.txt''' file in it's PlugIns subfolder.  The way it is set up now it removes the necessity for all instances of "let" in syntax and adds support for "&=" which appends to the end of a string (similar to how "+=" works for numbers)
