@@ -1,10 +1,10 @@
 The '''Include''' plugin adds support for '''include:''' syntax which inserts the contents of a file where the line is.  It should be the only thing on that line.  It should be at the beginning of that line.  It's settings are currently set by [[Developer Settings.proc]].
 
 
-setEnv('keyword-include','include:')
-setEnv('path-include','C:\ACS\Dev-5\^resource\')
-setEnv('ext-include','.brs')
-fnHasKeyAdd('[lineStartsWith]'&env$('keyword-include'))
+ setEnv('keyword-include','include:')
+ setEnv('path-include','C:\ACS\Dev-5\^resource\')
+ setEnv('ext-include','.brs')
+ fnHasKeyAdd('[lineStartsWith]'&env$('keyword-include'))
 
 
 The environment variable '''keyword-include''' allows you to choose what precedes the file name.
