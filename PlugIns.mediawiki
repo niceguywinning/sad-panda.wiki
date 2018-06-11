@@ -1,0 +1,12 @@
+'''PlugIns''' all reside in sub-folders of the PlugIns folder.  The are processed in order, so each sub-folder starts with a two digit number to make the sequence of processing obvious.  If a folder has an extension (.anything) than the plugin is disabled and will not be processed.  Information is shared with plugins via [BambooForest.br] and [environment variables].
+
+Included PlugIns are
+
+*[Include]
+*[FixMissing] (not ready)
+*[CoreLibrary] (not ready)
+*[Tab to Space]
+*[Simple SRep]
+*[ExamDiff]
+*[Define] (not ready) This will implement lexi style define syntax and should allow for customizable keywords
+*[lineNumber]
